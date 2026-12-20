@@ -1,12 +1,10 @@
-# Word App — Persian to English Vocabulary App
+# Word App Project
 
-Prototype of a Persian-to-English vocabulary learning app (web + Android + site).
+پروژه اپ لغت فارسی به انگلیسی (نمونه وب).
 
-- Main app: `web-prototype.html`
-- Think-tank docs: `think-tank-final/`
-- Android prototype: `android-prototype/`
-- Site prototype: `proto-site/`
+- پیش‌نمایش: https://word-app-rq8w0h-preview.freebuff.site/
+- منبع اصلی: web-prototype.html
+- ۲۰۰ لغت، ۲۵ درس، مدل رایگان/اشتراک (۱۵/۴۰ هزار تومان)
+- SRS ۱/۳/۷/۱۴ روز + آزمون پایان تاپیک
 
-Preview (web): https://word-app-rq8w0h-preview.freebuff.site/
-
-Note: Large binary assets (screenshots, full project zip) are not committed here due to upload size limits. To push the full project (including the 26MB zip), save a GitHub Personal Access Token as a project secret named `GITHUB_TOKEN` in Freebuff (Settings → Project settings → Secrets), then ask to push.
+فایل کامل پروژه (zip) در چت پیوست شده است.
